@@ -223,7 +223,7 @@ from deep_translator import GoogleTranslator
 # ✅ Configure Gemini API
 if "GEMINI_API_KEY" in st.secrets:
     genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
-    model = genai.GenerativeModel("gemini-1.5-flash")
+    model = genai.GenerativeModel("gemini-3.5-flash-lite")
 else:
     st.error("⚠️ API Key not found! Please check Streamlit Secrets.")
     st.stop()
